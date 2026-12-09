@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# firmware images and personal firmware-patching scripts are not part of this repository
+*.fls
+*.bin
+custom_build/
+tools/

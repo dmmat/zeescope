@@ -1,0 +1,3 @@
+# ZeeScope: let the logged-in user talk to the scope's CH340 USB-serial bridge (Zeeweii DSO3D12)
+SUBSYSTEM=="usb", ATTR{idVendor}=="1a86", ATTR{idProduct}=="7523", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", TAG+="uaccess"

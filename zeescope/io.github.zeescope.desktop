@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=ZeeScope
+GenericName=Oscilloscope
+GenericName[uk]=Осцилограф
+Comment=Live waveforms, screen mirror and multimeter for Zeeweii DSO3D12 (ZeeTweak)
+Comment[uk]=Живий сигнал, дзеркало екрана й мультиметр для Zeeweii DSO3D12 (ZeeTweak)
+Exec=python3 @APPDIR@/zeescope.py
+Icon=io.github.zeescope
+Terminal=false
+Categories=Electronics;Engineering;Science;
+Keywords=oscilloscope;scope;dmm;multimeter;zeeweii;dso3d12;осцилограф;мультиметр;
+StartupNotify=true
+StartupWMClass=io.github.zeescope
